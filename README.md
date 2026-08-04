@@ -1,6 +1,6 @@
 # COMICVAULT 🦸
 
-COMICVAULT is a web application that allows users to search and explore Marvel and DC superheroes using a public API.
+A Marvel & DC Superhero Explorer built with HTML, CSS, JavaScript, and Fetch API.
 
 ## Features
 

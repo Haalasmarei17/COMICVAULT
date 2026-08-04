@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COMICVAULT - Marvel & DC Explorer</title>
+
+  <!-- Comic style font -->
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+  <div class="halftone-bg"></div>
+
+  <main class="container">
+
+    <header class="hero">
+      <div class="star">★</div>
+      <h1>COMICVAULT</h1>
+      <p>Marvel & DC Superhero Explorer</p>
+    </header>
+
+    <section class="search-box">
+      <label for="heroSearch">Search superhero name:</label>
+
+      <div class="input-row">
+        <input type="text" id="heroSearch" placeholder="Example: Spider-Man, Batman, Wonder Woman">
+        <button id="searchBtn">POW! Search</button>
+        <button id="randomBtn">Random Hero</button>
+      </div>
+
+      <div class="option-row">
+        <label for="publisherFilter">Publisher:</label>
+        <select id="publisherFilter">
+          <option value="all">Marvel & DC</option>
+          <option value="Marvel Comics">Marvel only</option>
+          <option value="DC Comics">DC only</option>
+        </select>
+
+        <button id="clearBtn">Clear Results</button>
+      </div>
+
+      <p id="typingMessage" class="typing-message"></p>
+    </section>
+
+    <section id="messageBox" class="message hidden"></section>
+
+    <section id="resultArea" class="cards-grid"></section>
+
+  </main>
+
+</body>
+</html>
